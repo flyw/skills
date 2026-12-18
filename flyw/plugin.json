@@ -1,7 +1,7 @@
 {
   "name": "flyw",
   "version": "1.0.0",
-  "description": "Agent ticket workflow, intent alignment, architecture blueprinting, cognitive safety, and project synchronization skills.",
+  "description": "Agent ticket workflow, contextual design grilling, visual explanations, Android APK distribution, audio DOA analysis, and project synchronization skills.",
   "author": {
     "name": "flyw"
   },
@@ -11,14 +11,11 @@
     "tickets",
     "orchestrator",
     "verifier",
-    "blueprint",
-    "cognitive-safety",
     "architecture",
-    "alignment",
     "apk-distribution",
     "android",
     "release-manager",
+    "audio-doa",
     "skills"
   ]
 }
-

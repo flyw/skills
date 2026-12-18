@@ -28,23 +28,12 @@ only verified `completed` tickets unlock their dependents. The orchestrator may 
 when a decision materially changes scope, behavior, risk, or authority, and otherwise resolves
 reversible details from repository evidence and safe defaults.
 
-### Intent alignment and cognitive safety
-
-- **cognitive-grounding-guard** — Encourages calibrated confidence and reduces unsupported assumptions.
-- **double-blind-circuit-breaker** — Pauses when ambiguity and uncertainty make execution unsafe.
-- **project-ideation-alignment** — Maps domain knowledge and clarifies intent at the beginning of a project.
-- **query-intent-alignment** — Expands underspecified requests and identifies missing constraints.
-
 ### Architecture and design
 
-- **blueprint** — Aligns context and scope before implementation, refactoring, or architectural changes.
 - **grill-with-context** — Runs a repository-aware design interview using project guidance and conversation context.
-- **pattern-composition** — Selects and combines design patterns for maintainable architectures.
 
 ### Collaboration and project context
 
-- **human-in-the-loop-feedback** — Supports user intervention, intermediate review, and correction of session context.
-- **output-presentation-formatter** — Structures complex technical output for easier review.
 - **show-me** — Explains topics with user-approved Mermaid, ASCII, tables, diffs, or pseudocode visuals.
 - **sync-project-summary** — Synchronizes project requirements and working agreements into `PROJECT.md` and `GEMINI.md`.
 
@@ -104,8 +93,8 @@ with 63 skills covering principles, parallel exploration, reviews, and hygiene.
 After installation, skills are available under the `flyw:` namespace. For example:
 
 ```text
-flyw:blueprint
-flyw:query-intent-alignment
+flyw:grill-with-context
+flyw:show-me
 flyw:agent-ticket-verifier
 ```
 

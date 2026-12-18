@@ -1,0 +1,4 @@
+interface:
+  display_name: "音频 MCP 与 DOA 打点分析"
+  short_description: "通过音频 MCP 获取原始录音，回放当前 DOA 算法并绘制打点时序图"
+  default_prompt: "使用 $native-audio-doa-timing 获取这个音频链接对应的原始录音和 ASR WAV，结合当前项目生成 DOA 打点时序图。"
