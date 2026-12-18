@@ -64,8 +64,14 @@ def stage_pstack_plugin(checkout: Path, staged_dest: Path) -> None:
     if not source_plugin_dir.is_dir():
         raise SystemExit(f"missing plugin directory: {source_plugin_dir}")
 
-    # Copy plugin directory (includes skills, agents, effort-agents, hooks, assets, pi, models.json, etc.)
+    # Copy plugin directory (includes skills, effort-agents, hooks, assets, pi, models.json, etc.)
     shutil.copytree(source_plugin_dir, staged_dest)
+
+    # Omit top-level Claude/plugin agents/ directory: Antigravity bills plugin agents at 4x quota
+    # (see poteto-mode/references/agy-tools.md) and Codex uses spawn_agent without Claude agents/.
+    agents_dir = staged_dest / "agents"
+    if agents_dir.is_dir():
+        shutil.rmtree(agents_dir)
 
     # Copy license, notices, and version files from repo root if present
     for filename in [

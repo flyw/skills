@@ -115,7 +115,7 @@ To copy and synchronize skills, run:
 ./sync-skills.sh
 ```
 
-At startup it asks whether skills should be placed in `~/.agents/skills`, `~/.codex/skills`, or `~/.gemini/config/plugins`.
+At startup it asks whether skills should be installed as Codex plugins (via the local marketplace) or copied into `~/.gemini/config/plugins`.
 
 ## Design principles
 

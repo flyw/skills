@@ -129,6 +129,26 @@ def create_plugin_configs(checkout: Path) -> None:
         json.dumps(plugin_data, indent=2) + "\n", encoding="utf-8"
     )
 
+    codex_dir = checkout / ".codex-plugin"
+    codex_dir.mkdir(parents=True, exist_ok=True)
+    codex_data = {
+        "name": "mattpocock",
+        "version": "1.0.0",
+        "description": plugin_data["description"],
+        "author": {"name": "Matt Pocock"},
+        "license": "Apache-2.0",
+        "keywords": plugin_data["keywords"],
+        "skills": "./skills/",
+        "interface": {
+            "displayName": "Matt Pocock Skills",
+            "shortDescription": "Engineering skills for TDD, code review, architecture, debugging, and domain modeling",
+            "category": "Developer Tools",
+        },
+    }
+    (codex_dir / "plugin.json").write_text(
+        json.dumps(codex_data, indent=2) + "\n", encoding="utf-8"
+    )
+
 
 def main() -> int:
     args = parse_args()

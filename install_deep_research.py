@@ -101,6 +101,26 @@ def create_plugin_configs(checkout: Path) -> None:
         json.dumps(plugin_data, indent=2) + "\n", encoding="utf-8"
     )
 
+    codex_dir = checkout / ".codex-plugin"
+    codex_dir.mkdir(parents=True, exist_ok=True)
+    codex_data = {
+        "name": "deep-research",
+        "version": "1.0.0",
+        "description": plugin_data["description"],
+        "author": {"name": "Weizhena"},
+        "license": "MIT",
+        "keywords": plugin_data["keywords"],
+        "skills": "./skills/",
+        "interface": {
+            "displayName": "Deep Research",
+            "shortDescription": "Structured deep research outlining, fan-out, and report generation",
+            "category": "Productivity",
+        },
+    }
+    (codex_dir / "plugin.json").write_text(
+        json.dumps(codex_data, indent=2) + "\n", encoding="utf-8"
+    )
+
 
 def main() -> int:
     args = parse_args()
