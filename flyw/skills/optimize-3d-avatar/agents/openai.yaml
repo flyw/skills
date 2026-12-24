@@ -1,0 +1,4 @@
+interface:
+  display_name: "Optimize 3D Avatars"
+  short_description: "Profile GLB models and reduce WebGL GPU load"
+  default_prompt: "Use $optimize-3d-avatar to profile this model and reduce GPU load while preserving its size, edge quality and animation timing."
